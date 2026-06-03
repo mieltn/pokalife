@@ -32,7 +32,7 @@ const WORKS: WorkItem[] = [
   { id: 11, src: "/images/work-11.jpg", title: "spectra",    category: "art direction",     scatter: { top: "68%", left: "42%", width: "11vw" } },
   { id: 12, src: "/images/work-12.jpg", title: "aegis",      category: "product render",    scatter: { top: "64%", left: "75%", width: "14vw" } },
   { id: 13, src: "/images/work-13.jpg", title: "noir",       category: "commercial",        scatter: { top: "78%", left: "22%", width: "12vw" } },
-  { id: 14, src: "/images/work-14.jpg", title: "monolith",   category: "cinematics",        scatter: { top: "76%", left: "56%", width: "13vw" } },
+  { id: 14, src: "/images/work-15.jpg", title: "good day",   category: "meme",              scatter: { top: "76%", left: "56%", width: "13vw" } },
 ]
 
 /* Thumbnail row helpers */
